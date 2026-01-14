@@ -47,6 +47,7 @@ go build -o qiaopan main.go
 ### 认证接口
 
 #### 登录
+
 ```
 POST /api/auth/login
 Content-Type: application/json
@@ -59,6 +60,7 @@ Content-Type: application/json
 ```
 
 响应：
+
 ```json
 {
   "code": 200,
@@ -78,12 +80,14 @@ Content-Type: application/json
 ### 用户接口（需要认证）
 
 #### 获取用户信息
+
 ```
 GET /api/user/info
 Authorization: Bearer <token>
 ```
 
 #### 更新用户信息
+
 ```
 PUT /api/user/info
 Authorization: Bearer <token>
@@ -165,4 +169,3 @@ backend/
 ## 许可证
 
 MIT
-
